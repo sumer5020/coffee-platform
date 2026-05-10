@@ -1,0 +1,24 @@
+{
+	"name": "modules/hiring",
+	"description": "",
+	"type": "library",
+	"version": "1.0",
+	"license": "proprietary",
+	"require": {},
+	"autoload": {
+		"psr-4": {
+			"Modules\\Hiring\\": "src/",
+			"Modules\\Hiring\\Tests\\": "tests/",
+			"Modules\\Hiring\\Database\\Factories\\": "database/factories/",
+			"Modules\\Hiring\\Database\\Seeders\\": "database/seeders/"
+		}
+	},
+	"minimum-stability": "stable",
+	"extra": {
+		"laravel": {
+			"providers": [
+				"Modules\\Hiring\\Providers\\HiringServiceProvider"
+			]
+		}
+	}
+}
